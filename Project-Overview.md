@@ -1,10 +1,11 @@
 # Navigation
+Nvagitaion bar provides the ability to go to ther pages of the app
 # Main Page
 Main page provides description of purpose of Student Helper
---photo
+![](https://github.com/ViktorKobylka/StudentHelper/blob/main/Wiki_images/main%20page.png)
 # Schedule
 This page show sorted list of subjects. The sort completed by the date and time.
---photo
+![](https://github.com/ViktorKobylka/StudentHelper/blob/main/Wiki_images/schedule.png)
 # Subjects
 ## List of subjects
 This page show unsorted list of subjects and provides the ability to edit or delete subjects
