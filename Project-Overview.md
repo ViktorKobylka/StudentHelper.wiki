@@ -26,7 +26,7 @@ This page show list of notes and provides the ability to edit or delete notes
 ![](https://github.com/ViktorKobylka/StudentHelper/blob/main/Wiki_images/list%20of%20notes.png)
 ### Edit current note
 This page show current note data and gives ability to change it. Form contains the check of empty fields
-https://github.com/ViktorKobylka/StudentHelper/blob/main/Wiki_images/edit%20current%20note.png
+![](https://github.com/ViktorKobylka/StudentHelper/blob/main/Wiki_images/edit%20current%20note.png)
 ### Delete
 This function provides the chance to delete note from the database
 ## Create new note
