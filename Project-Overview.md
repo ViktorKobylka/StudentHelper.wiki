@@ -14,5 +14,20 @@ This page show current subject data and gives ability to change it. Form contain
 --photo
 ### Delete
 This function provides the chance to delete subject from the database
-## Add subject
-This page gives ability to create new subject to the database. Form contains the check of empty fields
+--photo
+## Create new subject
+This page gives ability to add new subject to the database. Form contains the check of empty fields
+--photo
+# Student Notes
+## List of notes
+This page show list of notes and provides the ability to edit or delete notes
+--photo
+### Edit current note
+This page show current note data and gives ability to change it. Form contains the check of empty fields
+--photo
+### Delete
+This function provides the chance to delete note from the database
+--photo
+## Create new note
+This page gives ability to add new note to the database. Form contains the check of empty fields
+--photo
