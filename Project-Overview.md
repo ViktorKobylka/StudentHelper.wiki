@@ -1,5 +1,6 @@
 # Navigation
 Nvagitaion bar provides the ability to go to ther pages of the app
+![](https://github.com/ViktorKobylka/StudentHelper/blob/main/Wiki_images/navigation.png)
 # Main Page
 Main page provides description of purpose of Student Helper
 ![](https://github.com/ViktorKobylka/StudentHelper/blob/main/Wiki_images/main%20page.png)
